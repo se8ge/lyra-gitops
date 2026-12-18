@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: "https://github.com/se8ge/vagrant_test.git"
+    repoURL: "https://github.com/se8ge/lyra-gitops.git"
     targetRevision: main
     path: apps/checkout/raw
   destination:

@@ -8,11 +8,11 @@ spec:
   source:
     repoURL: "https://github.com/se8ge/lyra-gitops.git"
     targetRevision: main
-    path: apps/checkout/raw
+    path: apps/checkout/overlays/staging
   destination:
     server: https://kubernetes.default.svc
     namespace: default
   syncPolicy:
     automated:
       prune: true
-      selfHeal: false
+      selfHeal: true

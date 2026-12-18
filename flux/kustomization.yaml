@@ -6,6 +6,7 @@ metadata:
 spec:
   interval: 5m
   path: ./apps/catalogue
+  targetNamespace: default
   prune: false
   sourceRef:
     kind: GitRepository
